@@ -1,3 +1,13 @@
+> [!IMPORTANT]
+> **This repository is archived. Its replacement is [sales.demos](https://github.com/ericcames/sales.demos).**
+>
+> The F5 demo is moving there: a BIG-IP on AWS, web app deploy and remove, and rolling patching.
+> Progress is in [ericcames/sales.demos#248](https://github.com/ericcames/sales.demos/issues/248).
+> Start with the [README](https://github.com/ericcames/sales.demos#readme).
+>
+> Gathering BIG-IP facts and disabling a single pool member exist only here.
+> This repository stays readable, but gets no more updates.
+
 Ansible Automation Platform Daily Demo for F5
 =========
 A demo designed to build the F5 Infrastructure needed to showcase many of the use cases related to F5.  This builds a standalone F5 at Amazon and sets the admin password so you will be ready to go when the playbook is done building the infrastructure.
